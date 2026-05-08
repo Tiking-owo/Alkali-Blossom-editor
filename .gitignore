@@ -1,3 +1,11 @@
+node_modules
+dist
+out
+*.log*
+stats.html
+auto-imports.d.ts
+components.d.ts
+
 HELP.md
 target/
 !.mvn/wrapper/maven-wrapper.jar
